@@ -1,0 +1,36 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+frontend/.env
+frontend/.env.local
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Local data / logs
+*.log
+*.sqlite
+.env
+.env.*
+!.env.example
+/vendor
+node_modules
+__pycache__
+*.pyc
+venv
+.venv
+dist
+*.log
+*.db
+*.sqlite
+*.sqlite3
+.DS_Store
